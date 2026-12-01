@@ -1,8 +1,16 @@
 # Hi, I’m Shahid
 
-I build web apps and tools for exploring data. Here are two projects you can browse and run.
+I build hardware prototypes and web apps for exploring data.
 
 ## Selected projects
+
+### FridgeIQ
+
+At JAMHacks, my team built a smart fridge attachment to help reduce food waste. The prototype combined a Raspberry Pi camera, Arduino sensors, and a live dashboard to track what was in the fridge and estimate freshness.
+
+I helped troubleshoot the touchscreen dashboard during the build, including intermittent touch input and unexpected screen refreshes.
+
+**Raspberry Pi · Arduino · Camera and sensors · Web dashboard**
 
 ### SLOWTRACE X
 
